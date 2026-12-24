@@ -46,38 +46,6 @@ a { color: var(--accent); }
   font-size: 1.05rem;
   white-space: nowrap;
 }
-.nav ul {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  margin: 0;
-  padding: 0;
-}
-.nav ul a {
-  color: var(--muted);
-  text-decoration: none;
-  font-size: 0.9rem;
-  position: relative;
-  padding-bottom: 0.15rem;
-  transition: color 0.15s ease;
-}
-.nav ul a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 100%;
-  bottom: 0;
-  height: 1px;
-  background: var(--accent);
-  transition: right 0.2s ease;
-}
-.nav ul a.active { color: var(--fg); }
-.nav ul a.active::after { right: 0; }
-@media (hover: hover) and (pointer: fine) {
-  .nav ul a:hover { color: var(--fg); }
-  .nav ul a:hover::after { right: 0; }
-}
 
 .hero {
   padding: 4.5rem 1.5rem 3.5rem;
@@ -265,30 +233,9 @@ dl.profile dd { margin: 0; }
 dl.profile a { text-decoration: none; }
 dl.profile a:hover { text-decoration: underline; }
 
-footer {
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.85rem;
-  padding: 2.5rem 1.5rem;
-  border-top: 1px solid var(--border);
-}
-footer nav {
-  margin-bottom: 0.75rem;
-}
-footer nav a {
-  color: var(--muted);
-  text-decoration: none;
-  margin: 0 0.6rem;
-}
-footer nav a:hover { color: var(--fg); }
-
 @media (max-width: 640px) {
   .nav {
-    justify-content: flex-start;
     padding: 0.9rem 1.25rem;
-  }
-  .nav ul {
-    gap: 0.4rem 1rem;
   }
   .hero {
     padding: 3.5rem 1.25rem 3rem;
